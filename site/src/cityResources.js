@@ -72,8 +72,8 @@ export const cityResources = [
         "category": "flood",
         "title": "Cooper City issue reporting",
         "description": "Use the City issue-reporting page to report municipal concerns and request routing for drainage issues. The page also lists after-hours utility emergency instructions. Call 911 for immediate danger.",
-        "source": "https://www.coopercityfl.org/o/ccc/page/report-issue",
-        "checkedAt": "2026-11-19",
+        "source": "https://www.coopercity.gov/o/ccc/page/report-issue",
+        "checkedAt": "2026-12-19",
         "status": "official-directory"
       },
       {
